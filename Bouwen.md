@@ -1,0 +1,1 @@
+Dit project heb ik gebouwd met Sveltekit (als frontend) en Prismic.io (als backend CMS). Ik heb alle onderdelen opgedeeld in issues om daar vervolgens apparte branches mee te maken zodat ik al mijn features doormiddel van Pull Requests kan mergen. Zo hou ik alles netjes gescheiden en is het logisch wat voor code er op mijn main branch terecht.
