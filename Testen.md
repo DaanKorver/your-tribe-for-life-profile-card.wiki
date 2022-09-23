@@ -1,1 +1,1 @@
-Tested 8)
+Toen ik bezig was met bouwen heb ik Berat laten kijken naar mijn visitekaartje. Hij heeft mij feedback gegeven over de states van de sterren. Hier kwamen we erachter dat het niet altijd duidelijk was dat je op de sterren kon hoveren. Daarom heeft hij mij uitegeld dat ik states voor de sterren moest ontwerpen zodat het duidelijker was.
